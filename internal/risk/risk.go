@@ -79,6 +79,6 @@ func ES(xs []float64, conf float64) (float64, error) {
 
 // CI 返回 95% 置信区间 mean ± 1.96·stderr。
 func CI(mean, stderr float64) (lo, hi float64) {
-	d := 1.64 * stderr
+	d := 1.96 * stderr
 	return mean - d, mean + d
 }
